@@ -1,6 +1,5 @@
-## ⬇️ Download Latest Release (Windows x64)
+👉 ## ⬇️ Download Latest Release (Windows x64)
 👉 **[Download Fantasy-Ultra-Multi-Miner-v5.0.0-win64.zip](https://github.com)**
-
 
 ## 🚀 Fantasy Ultra Multi-Miner v5.0.0-ULTRA (Windows x64)
 
