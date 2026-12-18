@@ -61,3 +61,9 @@ Verify the downloaded archive (`Fantasy-Ultra-Multi-Miner-v5.0.0-win64.zip`):
 ```text
 c376e89e43f742b0911281ef97cbccd975aba563177d0b77915112f7dc2055ea  Fantasy-Ultra-Multi-Miner-v5.0.0-win64.zip
 ```
+
+---
+
+## 🏷️ Supported Coins & Search Tags (50)
+
+`zecnero`, `zmr`, `monero`, `xmr`, `zephyr`, `salvium`, `tari`, `xtm`, `scash`, `wownero`, `arqma`, `safex`, `epic-cash`, `veil`, `scala`, `kevacoin`, `yadacoin`, `blockzero`, `core-blockchain`, `veruscoin`, `verushash`, `raptoreum`, `fewbit`, `ghostrider`, `ravencoin`, `kawpow`, `neoxa`, `neurai`, `quai`, `satoxcoin`, `karlsenhashv2`, `pearlhash`, `kheavyhash`, `pyrinhashv2`, `radiant`, `blake3`, `digibyte`, `odocrypt`, `kylacoin`, `flex`, `cascoin`, `avian`, `minotaurx`, `yenten`, `tidecoin`, `fennec`, `luckypepe`, `kryptokrona`, `hacash`, `randomx`
