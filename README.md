@@ -1,20 +1,23 @@
-## 👉 ⬇️ Download Latest Release (Windows x64)
+## 👉 ⬇️ Download Latest Release (Windows x64 & Linux x86_64)
 https://github.com/lillotricoli79-code/Fantasy-Ultra-Multi-Miner/releases/tag/v5.0.0-ultra
 
 ![Fantasy Ultra Multi-Miner Live Telemetry](https://github.com/user-attachments/assets/a91ae569-c5b8-4ddb-942a-8d983713f122)
 
+![Fantasy Ultra Multi-Miner Cybernetic GUI](docs/fantasyminer_cyber_gui.png)
+
 ---
 
-# 🚀 Fantasy Ultra Multi-Miner v5.0.0-ULTRA (Windows x64)
+# 🚀 Fantasy Ultra Multi-Miner v5.0.0-ULTRA (Windows x64 & Linux x86_64)
 
-**Fantasy Ultra Multi-Miner v5.0.0-ULTRA** is a high-performance hybrid miner for Windows x64 (CPU + NVIDIA CUDA / OpenCL) featuring real-time split-panel telemetry, hardware monitoring (NVML), and support for 59+ Proof-of-Work algorithms in a single executable.
+**Fantasy Ultra Multi-Miner v5.0.0-ULTRA** is a high-performance hybrid miner for **Windows x64** and **Linux x86_64** (CPU + NVIDIA CUDA / OpenCL) featuring a **Cybernetic Web GUI (`:8075`)** with live configuration, real-time split-panel telemetry (`5,000`-line scrollback), hardware monitoring (NVML), ResMLP Neural AI, and support for 59+ Proof-of-Work algorithms in a single executable.
 
 ---
 
 ## ✨ Key Features
 
 - **Simultaneous Dual Engine (CPU + GPU):** Mine with all CPU threads (AVX2 / AES-NI) and NVIDIA GPUs (`xmrig-cuda.dll` + NVML) / AMD OpenCL at the same time.
-- **Automatic Memory & MSR Tuning:** `WinRing0x64.sys` kernel MSR preset (`intel` / `ryzen`) + automatic 2MB / 1GB Huge Pages support.
+- **Cybernetic Web GUI (`:8075`) & Live Config:** Launch `1_START_FANTASYMINER_CYBER_GUI.bat` (Windows) or `./1_start_cyber_gui.sh` (Linux) for 3D Holo-Core, ResMLP-6-16-8-1 Neural Engine visualizer, scrollable ANSI TrueColor logs, and **Live Miner Config** (Pool, Wallet, Algorithm, Worker, CPU Threads, and CUDA GPU).
+- **No Forced UAC (`asInvoker`):** Starts directly in standard user mode for instant CPU + CUDA mining; optionally run as Administrator for 2MB / 1GB Huge Pages & `WinRing0x64.sys` CPU MSR boost.
 - **Live Split-Panel Telemetry Console:** Color-coded real-time hashrate, power draw (`W`), efficiency (`H/W`), GPU temps/fan/clocks, strong-share highlights, and live pool job stream.
 - **Neural Auto-Tuner & Dual-Stream CUDA:** Built-in adaptive auto-tuner and non-blocking dual-stream GPU execution.
 - **Stratum, TLS & HTTP API:** Full TLS/SSL pool support (`--tls`, `--tls-fingerprint`) and local JSON telemetry API (`127.0.0.1:21550`).
@@ -24,12 +27,12 @@ https://github.com/lillotricoli79-code/Fantasy-Ultra-Multi-Miner/releases/tag/v5
 
 ## 📦 Package Contents
 
-- `fantasyminer.exe` — Main Windows x64 miner executable
-- `xmrig-cuda.dll` — Native NVIDIA CUDA backend plugin (keep in the same folder)
-- `WinRing0x64.sys` — Kernel driver for CPU MSR register tuning (keep in the same folder)
-- `config.json` — Optional JSON configuration file
-- `start.bat` — Quick-launch batch file
-- `README.txt` — Included quick-reference guide
+- `fantasyminer.exe` / `fantasyminer` — Main Windows x64 / Linux x86_64 miner executable
+- `cyber_gui/fantasy_miner_gui.py` — Cybernetic Neural Telemetry & Live Config Web GUI (`:8075`)
+- `1_START_FANTASYMINER_CYBER_GUI.bat` / `1_start_cyber_gui.sh` — One-click Cybernetic GUI launcher
+- `2_START_FANTASYMINER_RX0.bat` & `3_START_FANTASYMINER_KAWPOW.bat` (and Linux `.sh` scripts) — Ready-to-edit launchers (`user_wallet`)
+- `xmrig-cuda.dll` + NVRTC & OpenSSL DLLs — Native NVIDIA CUDA & TLS runtime (included in Win64 zip)
+- `WinRing0x64.sys`, `neural_brain.cfg`, `README.txt`
 
 ---
 
@@ -56,10 +59,11 @@ fantasyminer.exe -a rx/0 -o stratum+tcp://POOL_ADDRESS:PORT -u YOUR_WALLET.Worke
 
 ## 🔒 Checksum (SHA-256)
 
-Verify the downloaded archive (`Fantasy-Ultra-Multi-Miner-v5.0.0-win64.zip`):
+Verify the downloaded archives (`SHA256SUMS.txt`):
 
 ```text
-c376e89e43f742b0911281ef97cbccd975aba563177d0b77915112f7dc2055ea  Fantasy-Ultra-Multi-Miner-v5.0.0-win64.zip
+3f5da47a9d4d155182af74e0ccacc83f43c350ee51f16c3e505c1db1efd2d33e  FantasyMiner-5.0.0-ULTRA-win64.zip
+0abb42f26fe6a812ad81439720847298b1e4b87ff451e497dbd8af08912a3ada  FantasyMiner-5.0.0-ULTRA-linux-x86_64.tar.gz
 ```
 
 ---
