@@ -3,6 +3,8 @@ https://github.com/lillotricoli79-code/Fantasy-Ultra-Multi-Miner/releases/tag/v5
 
 ![Fantasy Ultra Multi-Miner Live Telemetry](https://github.com/user-attachments/assets/a91ae569-c5b8-4ddb-942a-8d983713f122)
 
+![Fantasy Ultra Multi-Miner Cybernetic GUI](docs/fantasyminer_cyber_gui.png)
+
 ---
 
 # 🚀 Fantasy Ultra Multi-Miner v5.0.0-ULTRA (Windows x64)
